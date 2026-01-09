@@ -12,4 +12,6 @@ o Instructions to run the game
 
 Rock–Paper–Scissors is a simple two-player game where each player chooses rock, paper, or scissors at the same time. The winner is determined by fixed rules, and the game can be played in quick rounds for fun or decision-making.
 
-o GITHUB link
+o GITHUB link:
+
+https://github.com/pogitoygaming-ui/DC101_Game_CasiliCrisLawrence.git
